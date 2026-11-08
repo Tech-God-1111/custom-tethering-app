@@ -1,0 +1,13 @@
+{
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "adapter": "nikon_qwen_lora_v2",
+    "training_examples": 192,
+    "validation_examples": 24,
+    "test_examples": 24,
+    "epochs": 10,
+    "best_checkpoint": "/content/drive/MyDrive/Nikon_AI/checkpoints/nikon_v2/checkpoint-96",
+    "best_validation_loss": 1.6928653717041016,
+    "test_loss": 1.6454838514328003,
+    "lora_rank": 8,
+    "lora_alpha": 16
+}
